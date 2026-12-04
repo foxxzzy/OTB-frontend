@@ -32,6 +32,7 @@ jobs:
       - run: npm run lint
       - run: mkdir -p test-results
       - run: npm test -- --runInBand --json --outputFile=test-results/jest.json
+      - run: npm run test:security:api
       - run: npm run test:security:tooling
       - run: npm run test:security:headers
       - run: npm run security:check

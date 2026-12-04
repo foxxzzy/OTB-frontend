@@ -100,7 +100,7 @@ test('production EAS permits approved synthetic content but blocks incomplete co
   await mkdir(path.join(root,'scripts/legal'),{recursive:true});
   for(const file of ['model.mjs','validate-release.mjs'])await copyFile(path.join(appRoot,'scripts/legal',file),path.join(root,'scripts/legal',file));
   await copyFile(path.join(appRoot,'app.config.js'),path.join(root,'app.config.js'));
-  const childEnv={...process.env};delete childEnv.NODE_TEST_CONTEXT;
+  const childEnv={...process.env,EXPO_PUBLIC_API_URL:'https://api-fixture.pages.dev'};delete childEnv.NODE_TEST_CONTEXT;
   const run=profile=>spawnSync(process.execPath,['-e','require("./app.config.js")({config:{}})'],{cwd:root,env:{...childEnv,EAS_BUILD_PROFILE:profile,OTB_LEGAL_RELEASE:'0'},encoding:'utf8',timeout:15000});
   const approved=run('production');assert.equal(approved.status,0,approved.stderr);
   config.operatorName=null;await writeFile(path.join(root,'legal/publication.json'),JSON.stringify(config));

@@ -6,8 +6,8 @@
     "node": ">=24.3.0 <25"
   },
   "overrides": {
-    "glob@>=9 <14.0.2": "14.0.4",
-    "minimatch@>=7 <11.0.1": "11.0.5"
+    "glob@>=9 <14.0.7": "14.0.7",
+    "minimatch@>=7 <11.0.10": "11.0.10"
   },
   "dependencies": {
     "@expo-google-fonts/ibm-plex-mono": "^0.4.1",
@@ -89,7 +89,8 @@
     "legal:release": "node scripts/legal/validate-release.mjs",
     "legal:site": "npm run legal:check && node scripts/legal/build-site.mjs",
     "legal:site:draft": "npm run legal:generate && node scripts/legal/build-site.mjs --draft",
-    "test:legal": "node --test --test-isolation=none scripts/legal/legal.test.mjs"
+    "test:legal": "node --test --test-isolation=none scripts/legal/legal.test.mjs",
+    "test:security:api": "node --test --test-isolation=none scripts/production-api.test.mjs"
   },
   "private": true,
   "jest": {
