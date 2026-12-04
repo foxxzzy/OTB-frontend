@@ -1,0 +1,36 @@
+OTB frontend source
+
+Requires Node 24.x (.nvmrc) and npm. Run:
+  npm ci
+  cp .env.example .env
+  npm start
+  npm run web
+
+Supply your own public Supabase URL/publishable key and API URL in .env.
+Only publishable client configuration belongs in the frontend. Never use private
+service-role keys. The app can be built with synthetic values; live account,
+club and scanning features require compatible Supabase and backend services.
+The separately hosted backend implementation and SQL migrations are not included.
+
+Regenerate bundled resources with npm run build:board, build:openings and
+build:engine. Engine generation also runs during npm ci. Editable board/engine
+source archives, exact NNUE weights, provenance and licence notices are retained
+under third_party/. See its SOURCE.txt files for upstream build instructions.
+
+Validate with npm run typecheck, npm run lint, npm test -- --runInBand,
+npm run licences:check, npm run test:licensing, npm run legal:check,
+npm run test:legal and npm run test:engine:smoke.
+Use npm run build:secure-web for a web export. Native development uses npm run
+android or npm run ios with the Expo development toolchain. EAS uses eas.json;
+supply your own project identifiers and signing credentials. Production legal
+and licensing gates report outstanding reviews; source publication does not
+assert that store, artwork or native dependency reviews have been completed.
+
+The maintained legal/ sources generate the legal text bundled in the app.
+Internal documentation, ordinary READMEs, private Git history, local environment
+files, signing credentials, SQL and database regression tooling are omitted.
+Upstream archives remain intact, including their required build documentation.
+
+For every distributed app update, publish the matching complete source revision
+and preserve its immutable tag/archive. A repository home alone does not map
+all future app builds to their corresponding source.

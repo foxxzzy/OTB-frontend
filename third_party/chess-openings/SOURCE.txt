@@ -1,0 +1,17 @@
+# chess-openings (lichess)
+
+The ECO opening names used for local opening identification.
+
+- **Source:** https://github.com/lichess-org/chess-openings
+- **Version:** commit `c67912be581f0793dbaa776be5ccf111e01f88d9`
+- **Files:** `a.tsv` … `e.tsv`, unmodified. Columns: `eco`, `name`, `pgn` (SAN).
+- **Licence:** public domain. From the upstream README: "As a collection of
+  facts, this data set is in the public domain. Considerable effort was spent
+  curating and cleaning the data. Insofar as that qualifies for copyright, the
+  work is released under the CC0 Public Domain Dedication."
+  (https://creativecommons.org/publicdomain/zero/1.0/)
+
+`npm run build:openings` turns these files into
+`src/features/openings/data/openings.generated.ts` (committed). To update the
+dataset, replace the TSVs, update the commit above and in
+`scripts/build-openings.mjs`, and rebuild.

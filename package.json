@@ -1,0 +1,112 @@
+{
+  "name": "otb-home",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "engines": {
+    "node": ">=24.3.0 <25"
+  },
+  "overrides": {
+    "glob@>=9 <14.0.2": "14.0.4",
+    "minimatch@>=7 <11.0.1": "11.0.5"
+  },
+  "dependencies": {
+    "@expo-google-fonts/ibm-plex-mono": "^0.4.1",
+    "@expo-google-fonts/schibsted-grotesk": "^0.4.2",
+    "@lichess-org/chessground": "^10.4.1",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "9.2.1",
+    "@react-navigation/bottom-tabs": "^7.19.2",
+    "@react-navigation/native": "^7.4.1",
+    "@react-navigation/native-stack": "^7.19.2",
+    "@supabase/supabase-js": "^2.117.2",
+    "chess.js": "^1.4.0",
+    "expo": "~58.0.23",
+    "expo-clipboard": "~58.0.4",
+    "expo-constants": "~58.0.15",
+    "expo-crypto": "~58.0.7",
+    "expo-dev-client": "~58.0.18",
+    "expo-file-system": "~58.0.13",
+    "expo-font": "~58.0.11",
+    "expo-image-picker": "~58.0.10",
+    "expo-linking": "~58.0.15",
+    "expo-network": "~58.0.4",
+    "expo-notifications": "~58.1.8",
+    "expo-secure-store": "~58.0.2",
+    "expo-sharing": "~58.0.21",
+    "expo-status-bar": "~58.0.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.10.1",
+    "react-native-screens": "~4.30.0",
+    "react-native-svg": "15.16.0",
+    "react-native-url-polyfill": "^4.0.0",
+    "react-native-web": "^0.21.4",
+    "react-native-webview": "14.0.1"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^14.1.0",
+    "@types/jest": "^30.0.0",
+    "@types/react": "~19.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.72.1",
+    "@typescript-eslint/parser": "^8.72.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.13",
+    "js-yaml": "^5.5.0",
+    "react-test-renderer": "19.3.0",
+    "supabase": "^3.0.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "dev": "expo start",
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "build:board": "node scripts/build-chessboard-html.mjs",
+    "build:engine": "node scripts/build-engine-html.mjs",
+    "build:openings": "node scripts/build-openings.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "postinstall": "node scripts/harden-tooling.mjs && node scripts/build-engine-html.mjs",
+    "test:security:tooling": "node --test --test-isolation=none scripts/security-tooling.test.mjs",
+    "security:check": "node scripts/check-dependencies.mjs",
+    "security:secrets": "node scripts/check-source-secrets.mjs",
+    "test:security:headers": "node --test --test-isolation=none scripts/web-security-headers.test.mjs",
+    "build:secure-web": "expo export --platform web && node scripts/write-web-security-headers.mjs dist",
+    "lint": "eslint src scripts app.config.js",
+    "licences:generate": "node scripts/licensing/generate-notices.mjs",
+    "licences:check": "node scripts/licensing/generate-notices.mjs --check && node scripts/licensing/verify-stockfish.mjs && node scripts/licensing/verify-chess-assets.mjs && node scripts/build-chessboard-html.mjs --check && node scripts/build-openings.mjs --check",
+    "licences:release": "npm run licences:check && node scripts/licensing/release-check.mjs",
+    "test:licensing": "node --test --test-isolation=none scripts/licensing/licensing.test.mjs",
+    "test:engine:smoke": "node scripts/licensing/smoke-stockfish.mjs",
+    "licences:export-check": "node scripts/licensing/check-runtime-export.mjs",
+    "legal:generate": "node scripts/legal/generate.mjs",
+    "legal:check": "node scripts/legal/generate.mjs --check",
+    "legal:release": "node scripts/legal/validate-release.mjs",
+    "legal:site": "npm run legal:check && node scripts/legal/build-site.mjs",
+    "legal:site:draft": "npm run legal:generate && node scripts/legal/build-site.mjs --draft",
+    "test:legal": "node --test --test-isolation=none scripts/legal/legal.test.mjs"
+  },
+  "private": true,
+  "jest": {
+    "preset": "jest-expo",
+    "roots": [
+      "<rootDir>/src"
+    ],
+    "moduleNameMapper": {
+      "^@/(.*)$": "<rootDir>/src/$1"
+    },
+    "setupFilesAfterEnv": [
+      "<rootDir>/src/testSupport/denyNetwork.ts"
+    ]
+  },
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foxxzzy/OTB-frontend.git"
+  }
+}

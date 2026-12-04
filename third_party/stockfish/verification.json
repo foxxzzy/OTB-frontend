@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "reviewedOn": "2026-11-12",
+  "engineVersion": "Stockfish 18 Lite WASM",
+  "packageVersion": "stockfish@18.0.8",
+  "sourceCommit": "93c994592dcf3b4b21052ab925e9b534df9c0918",
+  "sourceArchiveUrl": "https://codeload.github.com/nmrugg/stockfish.js/tar.gz/93c994592dcf3b4b21052ab925e9b534df9c0918",
+  "npmIntegrity": "sha512-z+f2UMPXLylDBGjv9e9zU8QulY7hUl8MYHesLRrdddewlOXjJrUSmtNmbtID1/F72EPhq0CCkCNxgWS5MQVWtQ==",
+  "npmArchiveSha256": "bf7f06511204543b82bd77db2c6fa61c0de94678ee20c1a8d0962309095d2480",
+  "loader": "third_party/stockfish/stockfish-18-lite-single.js",
+  "wasm": "third_party/stockfish/stockfish-18-lite-single.wasm",
+  "generated": "src/features/analysis/engine/webview/engineHtml.generated.ts",
+  "network": {
+    "name": "nn-9067e33176e8.nnue",
+    "path": "third_party/stockfish/source/nn-9067e33176e8.nnue",
+    "memoryOffset": 34640,
+    "sha256": "9067e33176e8c5edb7aa8db6a3aedd012f84a1f39872e86357c6c2d0993f314d"
+  },
+  "build": {
+    "toolchain": "Emscripten 3.1.7 (upstream strict check); runtime reports clang++ 15.0.0",
+    "recipe": "node build.js --lite --single-threaded --no-split --strict-em-check",
+    "reproduced": false,
+    "evidence": "Pinned registry gitHead, source package version, identical npm JS/WASM, runtime UCI, reconstructed embedded network match. Emscripten is not installed; no recompilation was performed."
+  },
+  "assets": [
+    {
+      "path": "third_party/stockfish/stockfish-18-lite-single.js",
+      "bytes": 21429,
+      "sha256": "5243fd9b276cab7dfe3ad1d43ab9ead73568fac76468c614242977a210c4a391"
+    },
+    {
+      "path": "third_party/stockfish/stockfish-18-lite-single.wasm",
+      "bytes": 7295411,
+      "sha256": "a8fbc05ec6920b56d7485826dcb02c5ffd2826bcbf751cf973046f237a9096f1"
+    },
+    {
+      "path": "third_party/stockfish/Copying.txt",
+      "bytes": 35821,
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
+    },
+    {
+      "path": "third_party/stockfish/source/stockfish.js-18.0.8-source.tar.gz",
+      "bytes": 591162,
+      "sha256": "ef9b6e9bd66de9869dc4715979ada23c6ab4fa96648025823a0a865f300667b2"
+    },
+    {
+      "path": "third_party/stockfish/source/nn-9067e33176e8.nnue",
+      "bytes": 6617595,
+      "sha256": "9067e33176e8c5edb7aa8db6a3aedd012f84a1f39872e86357c6c2d0993f314d"
+    },
+    {
+      "path": "third_party/stockfish/source/NNUE-CC0-1.0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "path": "scripts/build-engine-html.mjs",
+      "bytes": 2646,
+      "sha256": "69e7634c5e1b0b74568e795048f6918fb59a5aeff5eb3283a17011d8f85bcc68"
+    },
+    {
+      "path": "src/features/analysis/engine/webview/enginePage.ts",
+      "bytes": 6318,
+      "sha256": "2ac594cbd6a19a027ba9c6f61c65b21fdde4082b11b62392db92ec7412520a4a"
+    },
+    {
+      "path": "src/features/analysis/engine/webview/engineBridge.ts",
+      "bytes": 3732,
+      "sha256": "ffc5eae7f052df49fa12c989a29bd71109f7cc77d9faeee7840a5f90c8062ee9"
+    },
+    {
+      "path": "src/features/analysis/engine/LocalEngineHost.tsx",
+      "bytes": 2176,
+      "sha256": "9777df9ef527b25a772a0a921a4a9ea1639ce2ca6e75429909703f67da92f8dd"
+    },
+    {
+      "path": "src/features/analysis/engine/LocalEngineHost.web.tsx",
+      "bytes": 1767,
+      "sha256": "253c72d78064af4fbb2428cda45da9ad2d9a7b382a815122ebbf9ecc33c687b9"
+    },
+    {
+      "path": "src/features/analysis/engine/webview/engineHtml.generated.ts",
+      "bytes": 9752808,
+      "sha256": "415ff0d25fdb72a1eb4f37132d2fc8a1ba3fb9871142c8275c31941088ec5513"
+    },
+    {
+      "path": "third_party/stockfish/source/AUTHORS",
+      "bytes": 6390,
+      "sha256": "8a3322e37f144896d724ef6b8f4395bf30e4e996c636d38d72789ff812fb33cc"
+    },
+    {
+      "path": "third_party/stockfish/source/npm-18.0.8-metadata.json",
+      "bytes": 1767,
+      "sha256": "3bc5ea9764a5bef33744c695cc217e7932af43d7d6483bb8e0be299101cf4f21"
+    }
+  ]
+}

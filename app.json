@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "OTB",
+    "slug": "otb-home",
+    "scheme": "otb",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F6F2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "OTB uses your photos so you can add scoresheet pictures you have already taken.",
+          "cameraPermission": "OTB uses the camera to photograph your scoresheets."
+        }
+      ],
+      "expo-sharing",
+      "expo-status-bar",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "fixtures",
+          "color": "#E0A27D"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "93f76716-86fd-4688-9ac1-853a19e2b3d4"
+      }
+    },
+    "owner": "jelleswiet"
+  }
+}

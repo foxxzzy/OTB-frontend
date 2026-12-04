@@ -1,0 +1,47 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "pkg:npm/%40lichess-org/chessground@10.4.1",
+      "digest": {
+        "sha512": "9bac72253a2ae50c389e54ca1b1d819abee6c5ef86ec669536f6f7feaf3ada5b34357e9c4083c2877bb3c854c89fa03f5897429339cdf3f159c8de1b2dace771"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://slsa-framework.github.io/github-actions-buildtypes/workflow/v1",
+      "externalParameters": {
+        "workflow": {
+          "ref": "refs/heads/master",
+          "repository": "https://github.com/lichess-org/chessground",
+          "path": ".github/workflows/release.yaml"
+        }
+      },
+      "internalParameters": {
+        "github": {
+          "event_name": "workflow_dispatch",
+          "repository_id": "20291042",
+          "repository_owner_id": "16491637"
+        }
+      },
+      "resolvedDependencies": [
+        {
+          "uri": "git+https://github.com/lichess-org/chessground@refs/heads/master",
+          "digest": {
+            "gitCommit": "879430b52952b02410af9222c3d803c97a4bb5af"
+          }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://github.com/actions/runner/github-hosted"
+      },
+      "metadata": {
+        "invocationId": "https://github.com/lichess-org/chessground/actions/runs/36535087659/attempts/1"
+      }
+    }
+  }
+}

@@ -1,0 +1,2141 @@
+{
+  "documents": [
+    {
+      "id": "privacy",
+      "path": "/privacy",
+      "title": "OTB PRIVACY POLICY",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "text": "Last updated: 12 November 2026"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB Life (\"OTB\") is a free chess app for recording games, tracking progress and managing chess club activities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We respect your privacy. This policy explains what information we collect, why we use it and how you can control it."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "1. Information We Collect",
+          "id": "1-information-we-collect"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you use OTB, we may collect:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "strong",
+                "text": "Account information:"
+              },
+              {
+                "type": "text",
+                "text": " Your name, username, email address and date of birth."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Chess information:"
+              },
+              {
+                "type": "text",
+                "text": " Your ECF code, optional FIDE ID, ratings, games, moves and results."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Club information:"
+              },
+              {
+                "type": "text",
+                "text": " Memberships, fixtures, events, team selections and availability."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "User content:"
+              },
+              {
+                "type": "text",
+                "text": " Shared games, event details, reports and other information you submit."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Technical information:"
+              },
+              {
+                "type": "text",
+                "text": " Notification tokens, connection details and security or error logs."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some chess and club information may come from the English Chess Federation (ECF), club officials or other players. This may include information about people without OTB accounts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your email address, date of birth and ECF code are required to create an account. Other information is collected as needed for the features you use."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "2. How We Use Your Information",
+          "id": "2-how-we-use-your-information"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We use your information to:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "Create and maintain your account."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Save and display chess games, ratings and results."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Provide club, fixture and event features."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Protect younger players."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Send notifications and provide support."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Investigate reports and prevent inappropriate behaviour."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Maintain the security and reliability of OTB."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We do not sell your personal information, display targeted advertising or use behavioural product analytics."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "3. Legal Basis",
+          "id": "3-legal-basis"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Under UK data protection law, we process information on the following grounds:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "strong",
+                "text": "Contractual necessity:"
+              },
+              {
+                "type": "text",
+                "text": " Providing your account, saved games and requested app features."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Legitimate interests:"
+              },
+              {
+                "type": "text",
+                "text": " Supporting appropriate chess and club administration, maintaining security and investigating misuse, where these interests do not override individuals' rights."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Consent:"
+              },
+              {
+                "type": "text",
+                "text": " Where we specifically request permission for optional processing and rely on consent."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Legal obligations:"
+              },
+              {
+                "type": "text",
+                "text": " Where we are required to process information by law."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You may withdraw consent where it applies or object to processing based on legitimate interests, subject to applicable legal requirements."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "4. Sharing and Visibility",
+          "id": "4-sharing-and-visibility"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your account does not have a publicly accessible profile."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Saved games are private unless you choose to share them or grant authorised club officials access for a relevant club purpose."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Shared games are available to their permitted club audience. Authorised club officials may access information needed for memberships, fixtures, team selection and match reporting."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some chess ratings and competition records are already publicly available through the ECF."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "5. Younger Players",
+          "id": "5-younger-players"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB provides additional privacy protections for users under 18."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "Junior accounts do not have public profiles."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Games shared with ordinary users restrict identifying information about junior players."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Players under 16 cannot publish their own names through ordinary game sharing."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Players aged 16–17 may explicitly choose to include their own names where this feature is available."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Opponent identities are hidden in ordinary shared-game records."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Authorised club officials may access information necessary for legitimate club administration."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Juniors are excluded from product analytics."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Hiding names does not guarantee complete anonymity. A game or fixture may still be recognisable from other information."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Younger users can read our "
+            },
+            {
+              "type": "link",
+              "text": "Junior Privacy Guide",
+              "href": "/privacy/children",
+              "strong": true
+            },
+            {
+              "type": "text",
+              "text": " for a simpler explanation."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "6. Reports and Moderation",
+          "id": "6-reports-and-moderation"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Users can report inappropriate usernames, display names, shared games, fixtures and events."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Reports about club activities are normally reviewed by authorised club management. Account-name reports are handled by the OTB operator, and users can escalate serious concerns directly to OTB."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Reports are stored securely using Supabase. They may contain the reported content or name, the reason for reporting, an optional explanation and information needed to investigate the complaint."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Access is restricted to authorised reviewers. We use reports to investigate concerns, enforce our rules and protect users."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "7. Third-Party Services",
+          "id": "7-third-party-services"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB uses external services to operate the app, including:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "strong",
+                "text": "Supabase:"
+              },
+              {
+                "type": "text",
+                "text": " Authentication and data storage."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Hosting providers:"
+              },
+              {
+                "type": "text",
+                "text": " Operating and securing our backend."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Expo, Apple and Google:"
+              },
+              {
+                "type": "text",
+                "text": " Delivering notifications where enabled."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "English Chess Federation:"
+              },
+              {
+                "type": "text",
+                "text": " Retrieving relevant chess information."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "These providers process information as necessary to deliver their services."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some information may be processed outside the United Kingdom. Where applicable, international transfers are protected by legally recognised safeguards, including adequacy regulations or appropriate contractual protections. You can contact us for information about relevant safeguards."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The initial free version of OTB does not send scoresheet photographs to OpenAI for AI processing."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "8. Data Retention and Deletion",
+          "id": "8-data-retention-and-deletion"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We keep account information and saved games while your account is active."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can request account deletion through the app or by contacting support. Account-owned information is removed through our deletion process, subject to applicable exceptions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some information may be retained where necessary for legitimate club records, security, legal obligations or resolving disputes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Security logs, backups, notifications, support correspondence and moderation reports are retained according to their operational, security or legal purpose and deleted when no longer necessary under our retention arrangements."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Information independently held by other users, clubs or the ECF may remain outside our control."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "9. Your Rights",
+          "id": "9-your-rights"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Under UK data protection law, you may have the right to:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "Access information held about you."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Correct inaccurate information."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Request deletion or restriction of processing."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Object to certain processing."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Receive certain information in a portable format."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Withdraw consent where applicable."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can exercise your rights by contacting "
+            },
+            {
+              "type": "link",
+              "text": "otblifesupport@gmail.com",
+              "href": "mailto:otblifesupport@gmail.com",
+              "strong": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can also make a complaint to the UK Information Commissioner's Office at "
+            },
+            {
+              "type": "link",
+              "text": "https://ico.org.uk",
+              "href": "https://ico.org.uk"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "10. Security",
+          "id": "10-security"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We use authentication, access controls and appropriate technical measures to protect personal information."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "No online service can guarantee absolute security. If you discover a security or privacy concern, please contact us."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "11. Updates",
+          "id": "11-updates"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We may update this policy as OTB develops or legal requirements change."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The latest version will be available through the app, with additional notice where required."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "12. Contact",
+          "id": "12-contact"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "For privacy questions, support, complaints or data requests:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "text": "Email:"
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "link",
+              "text": "otblifesupport@gmail.com",
+              "href": "mailto:otblifesupport@gmail.com"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "text": "Data controller:"
+            },
+            {
+              "type": "text",
+              "text": " Ethan Fox, operating OTB Life independently in the United Kingdom."
+            }
+          ]
+        }
+      ],
+      "version": "2026-11-12",
+      "effectiveDate": "2026-11-12",
+      "metadata": "Version 2026-11-12 · Effective 12 November 2026",
+      "approved": true,
+      "contentSha256": "352e43b1f43eacacf14bd3a8d7602f79f84b06888b904a421425655b23ed0ff9"
+    },
+    {
+      "id": "terms",
+      "path": "/terms",
+      "title": "OTB TERMS OF USE",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "text": "Last updated: 12 November 2026"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Welcome to OTB Life (\"OTB\"), a free chess app for players and clubs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By creating an account or using OTB, you agree to these terms."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "1. Using OTB",
+          "id": "1-using-otb"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB allows users to record games, track progress, join clubs and participate in chess activities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The app is currently free to use."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You agree to use OTB lawfully, respectfully and for its intended purpose."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "2. Accounts",
+          "id": "2-accounts"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You must provide accurate account information and keep your login credentials secure."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You must not impersonate another person, misuse another player's identity or attempt to access accounts without authorisation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you are under 18, we encourage you to review these terms with a parent or guardian."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "3. Games and Content",
+          "id": "3-games-and-content"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can record, edit and share chess games using OTB."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You retain any rights you hold in content you submit and grant OTB permission to store, process and display that content as necessary to provide the service."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You must not submit unlawful, abusive, discriminatory, threatening or deliberately misleading content."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You must respect other players' privacy and avoid unnecessarily disclosing private information."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "4. Clubs and Events",
+          "id": "4-clubs-and-events"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Chess clubs manage their own memberships, fixtures, events and related activities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Club administrators are responsible for using their permissions appropriately."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Unless expressly stated otherwise, clubs operate independently of OTB."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Joining a club through OTB does not automatically establish official membership of that club."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "5. Reporting and Moderation",
+          "id": "5-reporting-and-moderation"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Users can report inappropriate content, usernames, display names, fixtures and events through the app."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Club-related reports are normally directed to authorised club management. Account-name reports are handled through OTB's moderation process."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Users can also contact OTB directly about serious concerns, including privacy, safeguarding or misuse of club administrator permissions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We may investigate reports, remove inappropriate content, restrict access or suspend accounts where reasonably necessary to enforce these terms and protect users."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Deliberately malicious or abusive reporting is prohibited."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "6. Acceptable Behaviour",
+          "id": "6-acceptable-behaviour"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Users must not:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "Harass, threaten or discriminate against others."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Use offensive or deliberately impersonating usernames or display names."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Share another person's private information without an appropriate reason."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Misuse club administration permissions."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Attempt to interfere with OTB's security or operation."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Use OTB for fraudulent or unlawful activities."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "7. External Chess Information",
+          "id": "7-external-chess-information"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB may display information from external organisations, including the ECF."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We aim to present accurate information but cannot guarantee external ratings, results or records are complete or up to date."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB is not officially affiliated with or endorsed by the ECF, FIDE or individual chess clubs unless explicitly stated."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "8. Availability",
+          "id": "8-availability"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB is independently developed."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We aim to provide a reliable service but cannot guarantee uninterrupted availability or error-free operation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Features may be changed, improved or discontinued. We will provide appropriate notice where reasonably possible."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Users should maintain separate copies of important chess records when necessary."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "9. Intellectual Property",
+          "id": "9-intellectual-property"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB's original branding and materials remain the property of their respective owners."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some software components are open-source and subject to their own licences. Nothing in these terms overrides those licences."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You retain any applicable rights in content you contribute."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "10. Liability",
+          "id": "10-liability"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We take reasonable care in providing OTB."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "However, we cannot guarantee uninterrupted operation or the accuracy of information supplied by third parties."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "To the extent permitted by law, we are not responsible for losses arising from circumstances outside our reasonable control."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Nothing in these terms excludes liability that cannot legally be excluded or limits your statutory rights."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "11. Account Deletion",
+          "id": "11-account-deletion"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You may stop using OTB and request deletion of your account at any time."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Account deletion is available through the app, with support available where assistance is necessary."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some independent club or competition records may remain where there is a legitimate reason to retain them, as described in our "
+            },
+            {
+              "type": "link",
+              "text": "Privacy Policy",
+              "href": "/privacy"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "12. Changes and Governing Law",
+          "id": "12-changes-and-governing-law"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We may update these terms as OTB develops and provide notice of material changes where appropriate."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "These terms are governed by the laws of England and Wales, without affecting any mandatory legal protections that apply to you."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "13. Contact",
+          "id": "13-contact"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "For questions, complaints or support:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "link",
+              "text": "otblifesupport@gmail.com",
+              "href": "mailto:otblifesupport@gmail.com",
+              "strong": true
+            }
+          ]
+        }
+      ],
+      "version": "2026-11-12",
+      "effectiveDate": "2026-11-12",
+      "metadata": "Version 2026-11-12 · Effective 12 November 2026",
+      "approved": true,
+      "contentSha256": "d3d12ade0d0862e813864c21aa72dfb52a948a8b3374fd365a41adef2b293442"
+    },
+    {
+      "id": "children",
+      "path": "/privacy/children",
+      "title": "OTB JUNIOR PRIVACY GUIDE",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "text": "Last updated: 12 November 2026"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Your Privacy on OTB",
+          "id": "your-privacy-on-otb"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "OTB is an app where you can save chess games, learn from them and take part in your chess club."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We want you to enjoy playing chess while keeping your information safe."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "1. What Information Do We Collect?",
+          "id": "1-what-information-do-we-collect"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you join OTB, we ask for your:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "Name and username."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Email address."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Date of birth."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "ECF chess code."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We also save the chess games you record and information about the clubs you join."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We use your birthday to help apply the right privacy protections for your age."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "2. Who Can See Your Information?",
+          "id": "2-who-can-see-your-information"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your account does not have a public profile."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Your saved games are private unless you choose to share them or allow your club to use them for an appropriate purpose."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you're under 16, your name cannot be published through ordinary game sharing."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you're 16 or 17, you may be able to choose whether your name appears when sharing a game."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Other players' names are hidden in ordinary shared-game records."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Sometimes people may still recognise a game from information they already know, even when names are hidden."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "3. What Can Your Club See?",
+          "id": "3-what-can-your-club-see"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Club officials may need information about you to organise teams, fixtures and competitions."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This could include your name, chess information and whether you're available to play."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Only people with appropriate permissions should be able to access information needed for these activities."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "4. What We Don't Do",
+          "id": "4-what-we-don-t-do"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "We don't sell your personal information."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "We don't show targeted advertisements."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "We don't provide private messaging between users."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "We don't track you using behavioural product analytics."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "5. Reporting Problems",
+          "id": "5-reporting-problems"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you see an offensive name, inappropriate event or something that makes you uncomfortable, you can report it through the app."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Club-related reports may be reviewed by club officials."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can also contact OTB directly, especially if your concern is about a club official or your personal information."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can ask a parent, guardian or another trusted adult for help."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "6. You're in Control",
+          "id": "6-you-re-in-control"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can keep your games private, control sharing and request deletion of your account."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can also ask us to correct inaccurate information or explain how we use it."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Some official chess and club records may need to remain even after an account is deleted."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "7. Need Help?",
+          "id": "7-need-help"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If you have a question, something worries you or you want to report a problem, email:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "link",
+              "text": "otblifesupport@gmail.com",
+              "href": "mailto:otblifesupport@gmail.com",
+              "strong": true
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can also read our full "
+            },
+            {
+              "type": "link",
+              "text": "Privacy Policy",
+              "href": "/privacy"
+            },
+            {
+              "type": "text",
+              "text": " for more details."
+            }
+          ]
+        }
+      ],
+      "version": "2026-11-12",
+      "effectiveDate": "2026-11-12",
+      "metadata": "Version 2026-11-12 · Effective 12 November 2026",
+      "approved": true,
+      "contentSha256": "fc02a02a63e0c7b4dc4c5638e7f1403f00e325c6ea7696b98c169ed8864e7b42"
+    },
+    {
+      "id": "deletion",
+      "path": "/delete-account",
+      "title": "Delete an OTB account",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Request deletion without the app",
+          "id": "request-deletion-without-the-app"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Email "
+            },
+            {
+              "type": "link",
+              "text": "otblifesupport@gmail.com",
+              "href": "mailto:otblifesupport@gmail.com?subject=OTB%20account%20deletion"
+            },
+            {
+              "type": "text",
+              "text": " with the subject OTB account deletion. You do not need to reinstall the app or sign in to a public website to contact us. If possible, write from the account email and tell us which account needs help. If you cannot access that email, explain this so ownership can be checked proportionately."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "strong",
+              "text": "Never send your password, sign-in token or recovery code by email."
+            },
+            {
+              "type": "text",
+              "text": " There is no public password or deletion form on this page. Contacting us starts an assistance request; it does not immediately erase an account. We need to confirm authority before changing private data. Your privacy rights are not conditional on agreeing to Terms."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The operator is Ethan Fox. Business/contact details: Operating OTB Life independently in the United Kingdom.."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Delete from the app",
+          "id": "delete-from-the-app"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "text",
+                "text": "Open Settings → Account → Delete account."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Read what will be removed and what can remain."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Enter your current password in the app and type DELETE."
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "Confirm Delete account. A successful deletion signs you out on that device. If the operation fails or times out, read the message and check the account state before retrying; some file cleanup may already have happened."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This uses OTB's existing authenticated deletion process. Uninstalling the app, signing out or disabling push does not itself delete an account."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "If you own a club",
+          "id": "if-you-own-a-club"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The app blocks deletion while you own a club. Transfer ownership to an appropriate person or delete the club using the existing management controls before trying again. Do not close a club just to remove your own account without considering its other members. If ownership is disputed, inaccessible or cannot be resolved through the app, "
+            },
+            {
+              "type": "link",
+              "text": "email deletion assistance",
+              "href": "mailto:otblifesupport@gmail.com?subject=OTB%20club%20owner%20deletion%20help"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "[OWNER ACTION REQUIRED: Adopt a proportionate assisted transfer/closure/erasure process with authority checks and a responsible person. The existing app has no automated ownership override. Club ownership must not leave a rights request unreviewed indefinitely.]"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What deletion removes",
+          "id": "what-deletion-removes"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The implemented process removes the authentication account and account-owned profile, private birth/correction records, personal games and their shares/reporting grants, related owned analysis/scoresheet records and files where present, membership/team/assignment/availability links, personal events/attendance choices, inbox and push-device/preferences records. It uses the storage service to remove actual owned files and database cleanup for related rows."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What can remain, and why",
+          "id": "what-can-remain-and-why"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "strong",
+                "text": "ECF source records and shared chess reference data:"
+              },
+              {
+                "type": "text",
+                "text": " deleting an OTB account does not delete information independently held by the ECF. Cached/reference records used by other accounts are not simply owned by one account; accuracy/objection requests still need assessment."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Other players' records and club history:"
+              },
+              {
+                "type": "text",
+                "text": " another person's game is not deleted because it mentions you. Existing fixtures and some historical activity remain; structured account links are removed/redacted where implemented. Free-text names and independent exports are not comprehensively removed automatically. A request about remaining personal information must be assessed against its actual purpose and others' rights."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Recipient copies:"
+              },
+              {
+                "type": "text",
+                "text": " revoking a share or deleting an account cannot recall files someone already exported."
+              }
+            ],
+            [
+              {
+                "type": "strong",
+                "text": "Logs, backups and case records:"
+              },
+              {
+                "type": "text",
+                "text": " these require a defined retention/restore process and any justified exception, rather than a promise of immediate permanent erasure everywhere."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "[OWNER ACTION REQUIRED: Approve and state concrete retention periods or meaningful criteria, actual backup handling, the reasons for any retained personal data and how remaining records are reviewed. Verify the deployed cleanup migrations/storage effects in isolation before publication.]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "See the "
+            },
+            {
+              "type": "link",
+              "text": "Privacy Policy",
+              "href": "/privacy#9-your-rights"
+            },
+            {
+              "type": "text",
+              "text": " for rights requests and "
+            },
+            {
+              "type": "link",
+              "text": "privacy complaints",
+              "href": "/privacy#12-contact"
+            },
+            {
+              "type": "text",
+              "text": ". We normally handle rights requests within the applicable one-month period, subject to lawful exceptions/extensions explained where relevant. This is not a promise that every backup copy disappears within that time."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "link",
+              "text": "Support",
+              "href": "/support"
+            },
+            {
+              "type": "text",
+              "text": " · "
+            },
+            {
+              "type": "link",
+              "text": "Terms",
+              "href": "/terms"
+            },
+            {
+              "type": "text",
+              "text": " · "
+            },
+            {
+              "type": "link",
+              "text": "Back to top",
+              "href": "#top"
+            }
+          ]
+        }
+      ],
+      "version": "draft-1",
+      "effectiveDate": null,
+      "metadata": "Version draft-1 · Prepared 12 November 2026 · Not yet effective",
+      "approved": false,
+      "contentSha256": "78523ef9d71e37298fc260a33ca985a3535c15244b671edb60fabfd4cd487a00"
+    },
+    {
+      "id": "support",
+      "path": "/support",
+      "title": "OTB Support",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Contact OTB",
+          "id": "contact-otb"
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Email "
+            },
+            {
+              "type": "link",
+              "text": "otblifesupport@gmail.com",
+              "href": "mailto:otblifesupport@gmail.com"
+            },
+            {
+              "type": "text",
+              "text": " for help with OTB. The operator is Ethan Fox; contact/business details: Operating OTB Life independently in the United Kingdom.."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "You can contact us without an account. Explain the issue and include only the information needed to help. Do not send passwords, sign-in tokens, recovery codes or unnecessary identity documents. If a screenshot contains other people's information, remove unrelated details before sending it."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Choose what you need",
+          "id": "choose-what-you-need"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "start": 1,
+          "items": [
+            [
+              {
+                "type": "link",
+                "text": "Account deletion assistance",
+                "href": "/delete-account"
+              },
+              {
+                "type": "text",
+                "text": ", including when you cannot access the app or resolve club ownership."
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Privacy and data rights",
+                "href": "/privacy#9-your-rights"
+              },
+              {
+                "type": "text",
+                "text": ", including information recorded about someone without an OTB account."
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Privacy complaints",
+                "href": "/privacy#12-contact"
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Privacy for younger players",
+                "href": "/privacy/children"
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Report inappropriate content or a privacy concern",
+                "href": "mailto:otblifesupport@gmail.com?subject=OTB%20report%20or%20privacy%20concern"
+              },
+              {
+                "type": "text",
+                "text": ". Include enough context to locate the content. Use a share's club report control where available, or email if that option is missing or unsuitable."
+              }
+            ],
+            [
+              {
+                "type": "link",
+                "text": "Report a technical problem",
+                "href": "mailto:otblifesupport@gmail.com?subject=OTB%20technical%20problem"
+              },
+              {
+                "type": "text",
+                "text": ". Tell us what happened and the app/device version if known; never send your account password."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "For a routine membership decision, your club's administrators may be able to help. Contact OTB about misuse of the service or where approaching the club is unsafe or inappropriate. Support email is not an emergency service; seek appropriate emergency assistance if someone is in immediate danger."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "[OWNER ACTION REQUIRED: Confirm who monitors this mailbox, absence cover, secure handling and proportionate reporting/escalation/deletion procedures. No guaranteed custom response time, automated moderation system or live-chat service is claimed.]"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "link",
+              "text": "Privacy Policy",
+              "href": "/privacy"
+            },
+            {
+              "type": "text",
+              "text": " · "
+            },
+            {
+              "type": "link",
+              "text": "Terms of Service",
+              "href": "/terms"
+            },
+            {
+              "type": "text",
+              "text": " · "
+            },
+            {
+              "type": "link",
+              "text": "Back to top",
+              "href": "#top"
+            }
+          ]
+        }
+      ],
+      "version": "draft-1",
+      "effectiveDate": null,
+      "metadata": "Version draft-1 · Prepared 12 November 2026 · Not yet effective",
+      "approved": false,
+      "contentSha256": "b8ed533bbda1c07be5e219821344fb41434ed3c5b812a5b5ae156e3663a63bab"
+    }
+  ],
+  "publicationReady": false,
+  "publicationIssues": [
+    "A real public HTTPS base URL is required; no example/development URL is accepted.",
+    "Owner decision/process outstanding: lawfulBasesAndIndirectCollectionApproved.",
+    "Owner decision/process outstanding: retentionAndBackupsApproved.",
+    "Owner decision/process outstanding: providersRegionsAndTransfersVerified.",
+    "Owner decision/process outstanding: clubResponsibilitiesApproved.",
+    "Owner decision/process outstanding: childrenAndMinorTermsReviewed.",
+    "Owner decision/process outstanding: rightsAndComplaintsProcessOperational.",
+    "Owner decision/process outstanding: supportAndAssistedDeletionOperational.",
+    "Owner decision/process outstanding: deployedPrivacyControlsVerified.",
+    "Owner decision/process outstanding: termsReportingAndEnforcementApproved.",
+    "deletion: choose an approved effective date.",
+    "deletion: approve a final identifiable version.",
+    "deletion: content/version/configuration is unapproved or changed since approval.",
+    "deletion: unfinished owner actions/template markers.",
+    "support: choose an approved effective date.",
+    "support: approve a final identifiable version.",
+    "support: content/version/configuration is unapproved or changed since approval.",
+    "support: unfinished owner actions/template markers."
+  ],
+  "publicBaseUrl": null
+}

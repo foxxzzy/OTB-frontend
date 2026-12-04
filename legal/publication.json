@@ -1,0 +1,59 @@
+{
+  "preparedOn": "2026-11-12",
+  "operatorName": "Ethan Fox",
+  "operatorContactDetails": "Operating OTB Life independently in the United Kingdom.",
+  "publicBaseUrl": null,
+  "decisions": {
+    "lawfulBasesAndIndirectCollectionApproved": false,
+    "retentionAndBackupsApproved": false,
+    "providersRegionsAndTransfersVerified": false,
+    "clubResponsibilitiesApproved": false,
+    "childrenAndMinorTermsReviewed": false,
+    "rightsAndComplaintsProcessOperational": false,
+    "supportAndAssistedDeletionOperational": false,
+    "deployedPrivacyControlsVerified": false,
+    "termsReportingAndEnforcementApproved": false
+  },
+  "documents": {
+    "privacy": {
+      "file": "privacy-policy.md",
+      "path": "/privacy",
+      "version": "2026-11-12",
+      "effectiveDate": "2026-11-12",
+      "approved": true,
+      "approvedSha256": "352e43b1f43eacacf14bd3a8d7602f79f84b06888b904a421425655b23ed0ff9"
+    },
+    "terms": {
+      "file": "terms-of-service.md",
+      "path": "/terms",
+      "version": "2026-11-12",
+      "effectiveDate": "2026-11-12",
+      "approved": true,
+      "approvedSha256": "d3d12ade0d0862e813864c21aa72dfb52a948a8b3374fd365a41adef2b293442"
+    },
+    "children": {
+      "file": "childrens-privacy.md",
+      "path": "/privacy/children",
+      "version": "2026-11-12",
+      "effectiveDate": "2026-11-12",
+      "approved": true,
+      "approvedSha256": "fc02a02a63e0c7b4dc4c5638e7f1403f00e325c6ea7696b98c169ed8864e7b42"
+    },
+    "deletion": {
+      "file": "delete-account.md",
+      "path": "/delete-account",
+      "version": "draft-1",
+      "effectiveDate": null,
+      "approved": false,
+      "approvedSha256": null
+    },
+    "support": {
+      "file": "support.md",
+      "path": "/support",
+      "version": "draft-1",
+      "effectiveDate": null,
+      "approved": false,
+      "approvedSha256": null
+    }
+  }
+}

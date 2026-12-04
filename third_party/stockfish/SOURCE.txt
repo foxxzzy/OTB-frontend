@@ -1,0 +1,14 @@
+# Stockfish 18 Lite / stockfish.js 18.0.8
+
+Local, single-threaded WebAssembly engine. Runtime identifies itself as `Stockfish 18 Lite WASM`.
+
+- Implementation: [nmrugg/stockfish.js](https://github.com/nmrugg/stockfish.js), © 2026 Chess.com, LLC, based on Stockfish contributors' work. **Not the Lichess stockfish.js fork.**
+- Exact npm package: `stockfish@18.0.8`; loader/WASM are byte-identical to its published `bin/` files.
+- The registry records `gitHead` **93c994592dcf3b4b21052ab925e9b534df9c0918**. Source archive, npm metadata, AUTHORS and exact embedded network are retained in `source/`. The previous `v18.0.0`/`31a987…` source reference was insufficient and is retired.
+- Engine/glue: GPL version 3, full text `Copying.txt`. Embedded evaluation network `nn-9067e33176e8.nnue`: CC0, Linmiao Xu (linrock), separate full notice in `source/NNUE-CC0-1.0.txt`. Do not describe every file in this directory as GPL only.
+
+`scripts/build-engine-html.mjs` embeds the unchanged loader and base64 WASM into `engineHtml.generated.ts`, plus OTB's engine-page/bridge code. The hidden native WebView or web iframe exchanges UCI messages; no CDN or external inference is required. A WebView boundary alone does not determine GPL combined-work obligations.
+
+Run `npm run licences:check` and `npm run test:engine:smoke`. `verification.json` is the reviewed size/SHA-256 baseline, not an automatically updated trust file. Changes require an intentional provenance/source/licence review. The verifier checks actual generated content and the entire NNUE recovered from WASM static memory, not just filenames.
+
+Exact engine source and rebuild recipe: source/SOURCE.txt.

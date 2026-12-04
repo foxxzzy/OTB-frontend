@@ -1,0 +1,19 @@
+# Exact source inputs for the bundled Stockfish.js engine
+
+For `stockfish@18.0.8`, runtime `Stockfish 18 Lite WASM`:
+
+- `stockfish.js-18.0.8-source.tar.gz`: unmodified fork source at `93c994592dcf3b4b21052ab925e9b534df9c0918`, from GitHub codeload. Includes C++, NNUE evaluator, glue, build.js, Makefile, scripts, AUTHORS and GPL.
+- `nn-9067e33176e8.nnue`: exact reference network from the official Fishtest service. Same complete byte sequence recovered from the shipped WASM. The [official Fishtest upload terms](https://official-stockfish.github.io/docs/fishtest-wiki/Creating-my-first-test.html) specify CC0; its full text is retained separately; Linmiao Xu (linrock) is credited by the fork.
+- `npm-18.0.8-metadata.json`: original registry metadata identifying this source commit and distribution integrity.
+- `AUTHORS`: verbatim corresponding fork credit list; also bundled in the offline notice screen.
+
+Build only in a new isolated directory, with Node, GNU make and the pinned Emscripten 3.1.7 toolchain (including its LLVM/Binaryen/Closure requirements) activated:
+
+```sh
+tar -xzf /absolute/path/to/stockfish.js-18.0.8-source.tar.gz
+cd stockfish.js-93c994592dcf3b4b21052ab925e9b534df9c0918
+cp /absolute/path/to/nn-9067e33176e8.nnue src/
+node build.js --lite --single-threaded --no-split --strict-em-check
+```
+
+Read the included upstream README/Makefile/build.js for the exact configuration. Do not overwrite shipped app binaries. No isolated source build was run in Stage 2 because emcc is absent; binary/package/source/network correspondence and the actual shipped engine's UCI/NNUE smoke were verified. A successful engine launch is not an exact reproducibility claim.

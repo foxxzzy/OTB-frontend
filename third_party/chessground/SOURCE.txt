@@ -1,0 +1,9 @@
+# Chessground 10.4.1 source evidence
+
+Installed package: `@lichess-org/chessground@10.4.1`, GPL-3.0-or-later. [Upstream](https://github.com/lichess-org/chessground).
+
+The npm package tarball SHA-256 is `8bc1167bc62a2b69d8bbca425d28a30f4d29e5733fc8bb29281ab06086f9e9a7`. All 91 tarball members match the installed package. Registry integrity was checked. The saved npm provenance statement identifies commit `879430b52952b02410af9222c3d803c97a4bb5af` and release workflow run 36535087659. The attestation envelope was decoded and its subject digest matches the tarball; this audit did not separately validate its Sigstore certificate/transparency proof.
+
+The pinned archive here contains the complete TypeScript, assets, licence, package/build scripts, pnpm lock/config and tests. Its 21 `src/*.ts` files match the installed source byte-for-byte. No Chessground source modifications were found. Source archive SHA-256: `7b763f2bec24272ddd49ffe93a71d52e6922a3a8725ab717a76ab307ed700be1` (1,352,304 bytes).
+
+Build upstream in a separate directory using its own pnpm lock and declared Node/pnpm/TypeScript versions; no upstream compilation was performed here. OTB bundles `dist/` using esbuild through `scripts/build-chessboard-html.mjs` and imports it directly on web. Preserve OTB board config, wrappers, native SVG renderer and build scripts as combined frontend source. The app board output was regenerated with the locked OTB toolchain: only variable names changed relative to the prior generated JavaScript; AST-normalised output was identical. It is now byte-consistent with the current generator.

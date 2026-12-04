@@ -1,0 +1,113 @@
+{
+  "reviewedOn": "2026-11-12",
+  "chessgroundCommit": "879430b52952b02410af9222c3d803c97a4bb5af",
+  "openingsCommit": "c67912be581f0793dbaa776be5ccf111e01f88d9",
+  "boardNormalisedAstSha256": "6230d30df6cafc1c57f41785ffa2141ac7fdab5d1b4ed51fb7741abea7a3f060",
+  "assets": [
+    {
+      "path": "third_party/chess-pieces/cburnett/knight-white.svg",
+      "bytes": 598,
+      "sha256": "1407efd029cc1a59410db0a6b8c596817914c9c5edae303be7374b3d25dd82b4"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/king-white.svg",
+      "bytes": 616,
+      "sha256": "3f7f546c1c672cd4939c8577bdb53359517939a6719b4d65fb90c0c3a6e9d0ed"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/bishop-black.svg",
+      "bytes": 723,
+      "sha256": "b4343211dfa30fd8fb54f02bb6c088dfd64d586699503c7e4b38248546cab986"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/pawn-black.svg",
+      "bytes": 391,
+      "sha256": "fbf212c48bae17e1438369893b8b053f5a22128301514168a7961d984cb02257"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/king-black.svg",
+      "bytes": 818,
+      "sha256": "324683f02ba4eb5e24cc9b8a9059d6f95d47bb1fff6c2ef0994d247ade9bb23f"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/queen-white.svg",
+      "bytes": 785,
+      "sha256": "06cd2e8ab40436c3f7f841642e65cabf27c1a554ecdf67e984d778ad74c169ac"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/pawn-white.svg",
+      "bytes": 403,
+      "sha256": "c2d652c07fcdb4fb983ad26e45908e631e955bfd84cbae3e93ef5c26f5ad74ab"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/knight-black.svg",
+      "bytes": 820,
+      "sha256": "c9c51d6d11c2e3993bed1678cf744a205cf56f23c9d13df5af7ed664243e1c1c"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/rook-black.svg",
+      "bytes": 578,
+      "sha256": "6408c626e971e5cc09cbebc2f8c7b6e5db1ffe29ae612476ff474d53d0103c5b"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/bishop-white.svg",
+      "bytes": 706,
+      "sha256": "a0341e416a85b6bd05020bd9a3615f0d4359ebc776cfd9b2bbf2813ca1b73e0e"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/queen-black.svg",
+      "bytes": 918,
+      "sha256": "11989a32b8925061ddc6dcc63f9706cdef1f0575161345fb5050d7bba703605e"
+    },
+    {
+      "path": "third_party/chess-pieces/cburnett/rook-white.svg",
+      "bytes": 485,
+      "sha256": "c7033117813319e3c477629d337516e051ac2a5438460ad3abf21a8d9bca5bb0"
+    },
+    {
+      "path": "third_party/chess-openings/e.tsv",
+      "bytes": 43453,
+      "sha256": "2787c571c16758343352be5a3e1272cb79af9ad32f20884ea6af982026efbe13"
+    },
+    {
+      "path": "third_party/chess-openings/c.tsv",
+      "bytes": 132306,
+      "sha256": "b2e64f32e42e6418b327d03a55af65f3a18e762f7cbc0efffc7e9d1ed3aa7343"
+    },
+    {
+      "path": "third_party/chess-openings/d.tsv",
+      "bytes": 69199,
+      "sha256": "58cad40b886bd499717eabcce281d4bfcf00eeadbdc00552f42042cf4aac50d2"
+    },
+    {
+      "path": "third_party/chess-openings/b.tsv",
+      "bytes": 77372,
+      "sha256": "310f0997d5a26ac6c9abfabac028e47e78f24356a6ba322cfffbf8f5a3f88d25"
+    },
+    {
+      "path": "third_party/chess-openings/a.tsv",
+      "bytes": 66338,
+      "sha256": "41722fa3d44f294357326fe2ca1b956d9e56490b30efcfa68db61114c9df7e10"
+    },
+    {
+      "path": "third_party/chessground/chessground-10.4.1-source.tar.gz",
+      "bytes": 1352304,
+      "sha256": "7b763f2bec24272ddd49ffe93a71d52e6922a3a8725ab717a76ab307ed700be1"
+    },
+    {
+      "path": "third_party/chessground/chessground-attestation.json",
+      "bytes": 16655,
+      "sha256": "0df07c28cac363f1464d1445eb59ce583befe2fc706357c9c99bada46bebbd61"
+    },
+    {
+      "path": "src/features/chessboard/webview/boardHtml.generated.ts",
+      "bytes": 66067,
+      "sha256": "5540b6121e510f27b12ed840b8069f7dbf475d56a76aa92ea21593d659bde0d3"
+    },
+    {
+      "path": "src/features/openings/data/openings.generated.ts",
+      "bytes": 479439,
+      "sha256": "c49cd447fbd077649e410d39f3f4fa6af24aafe38e2b0c6ffe4f70a93eadfd0e"
+    }
+  ]
+}

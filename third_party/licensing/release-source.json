@@ -1,0 +1,18 @@
+{
+  "intendedFrontendLicense": "GPL-3.0-only",
+  "frontendLicenseApproved": true,
+  "frontend": {
+    "version": null,
+    "url": null,
+    "verified": false
+  },
+  "stockfish": {
+    "version": "18.0.8",
+    "url": null,
+    "verified": false
+  },
+  "appleDistributionReviewed": false,
+  "googleDistributionReviewed": false,
+  "nativeNoticesReviewed": false,
+  "appArtworkProvenanceApproved": false
+}
