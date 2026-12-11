@@ -20,7 +20,7 @@ import { SettingsGroup } from './components/SettingsGroup';
 
 type SettingsRoute = Extract<
   keyof RootStackParamList,
-  'AccountSettings' | 'ChessIdentitySettings' | 'AppearanceSettings' | 'NotificationSettings' | 'PrivacySettings' | 'ExportData' | 'Help'
+  'AccountSettings' | 'ChessIdentitySettings' | 'AppearanceSettings' | 'NotificationSettings' | 'PrivacySettings' | 'ExportData' | 'Help' | 'BlockedAccounts' | 'OperatorReports'
 >;
 
 export function SettingsScreen() {
@@ -40,6 +40,8 @@ export function SettingsScreen() {
     { route: 'NotificationSettings', label: 'Notifications', value: profile ? (profile.notificationsEnabled ? 'On' : 'Off') : '' },
     { route: 'PrivacySettings', label: 'Privacy', value: 'Per-game sharing' },
     { route: 'ExportData', label: 'Export data', value: 'PGN, CSV' },
+    { route: 'BlockedAccounts', label: 'Blocked accounts', value: '' },
+    ...(profile?.safety?.moderator?[{route:'OperatorReports' as const,label:'OTB safety review',value:''}]:[]),
     { route: 'Help', label: 'About & Support', value: '' },
   ];
 

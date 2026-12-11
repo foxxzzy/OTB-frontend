@@ -1,3 +1,4 @@
+import {getSafetyStatus} from '@/features/moderation/safetyRepository';
 import {validateDisplayName} from '@/features/moderation/nameValidation';
 import {withQuerySignal} from '@/lib/network/requests';
 // Database access for the signed-in user's profile. The `profiles` row is
@@ -39,7 +40,8 @@ export async function getMyProfile(signal?:AbortSignal): Promise<Profile> {
   if (error) throw toDataAccessError(error, 'We couldn’t load your profile.');
   const status=await withQuerySignal(supabase.rpc('get_my_onboarding_status'),signal);
   if(status.error)throw toDataAccessError(status.error,'We couldn’t check your required profile information.');
-  return {...toProfile(data),onboarding:status.data as unknown as {birthComplete:boolean;ecfComplete:boolean}};
+  const safety=await getSafetyStatus(signal);
+  return {...toProfile(data),safety,onboarding:status.data as unknown as {birthComplete:boolean;ecfComplete:boolean}};
 }
 
 export async function updateMyProfileSettings(update: ProfileSettingsUpdate, expectedUserId?: string): Promise<Profile> {

@@ -44,6 +44,10 @@ export type ManagementTabParamList = {
 };
 
 export type RootStackParamList = {
+  BehaviourRules: undefined;
+  BehaviourRulesInfo: undefined;
+  OperatorReports: undefined;
+  BlockedAccounts: undefined;
   Startup: undefined;
   Welcome: undefined;
   SignIn: undefined;

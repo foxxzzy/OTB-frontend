@@ -1,3 +1,4 @@
+jest.mock('@/features/moderation/safetyRepository',()=>({getSafetyStatus:jest.fn(async()=>({rulesAccepted:false,suspended:false,moderator:false}))}));
 import {supabase} from '@/lib/supabase/client';
 import {getMyProfile,updateMyProfileSettings} from './profileRepository';
 jest.mock('@/lib/supabase/client',()=>({supabase:{from:jest.fn(),rpc:jest.fn(async()=>({data:{birthComplete:false,ecfComplete:false},error:null}))}}));

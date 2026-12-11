@@ -1,3 +1,5 @@
+const mockGoBack=jest.fn();
+jest.mock('@react-navigation/native',()=>({useNavigation:()=>({canGoBack:()=>true,goBack:mockGoBack})}));
 import {act,fireEvent,render,screen} from '@testing-library/react-native';
 import {ThemeProvider} from '@/styles/ThemeProvider';
 import {ReportSheet} from './ReportSheet';
@@ -47,4 +49,12 @@ test('content report and name report are secondary menu actions',async()=>{
 test('an existing account-search name can be reported without adding account identifiers',async()=>{
  await render(show(<ReportSheet target={{type:'account',targetUsername:'visible_player'}} onClose={mockClose}/>));await fireEvent.press(screen.getByText('Impersonation'));await fireEvent.press(screen.getByRole('button',{name:'Submit report'}));
  expect(apiRequest).toHaveBeenCalledWith('/reports',{method:'POST',body:{type:'account',targetUsername:'visible_player',destination:'otb',reason:'impersonation',explanation:'',field:'display_name'}});
+});
+
+test('blocking an anonymous share author uses the publication id and leaves the content screen after success',async()=>{
+ await render(show(<ContentReportAction target={{type:'share',targetId:'safe-share',clubId:'club'}}/>));
+ await fireEvent.press(screen.getByRole('button',{name:'Content options'}));
+ await fireEvent.press(screen.getByRole('button',{name:'Block author'}));
+ expect(apiRequest).toHaveBeenCalledWith('/me/blocks',{method:'PUT',body:{shareId:'safe-share',clubId:'club',blocked:true}});
+ expect(mockGoBack).toHaveBeenCalledTimes(1);
 });

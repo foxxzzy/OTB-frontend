@@ -1,6 +1,7 @@
 
 /** The signed-in user's application profile (one row in `profiles`). */
 export interface Profile {
+  safety?:import('@/features/moderation/safetyRepository').SafetyStatus;
   onboarding?:{birthComplete:boolean;ecfComplete:boolean};
   id: string;
   /** Null until chess identity onboarding links a player. */

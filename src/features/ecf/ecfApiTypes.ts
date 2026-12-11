@@ -59,6 +59,6 @@ export interface EcfActivity extends EcfRecord {
 
 export type EcfHistoryUpdate = Omit<EcfSummary, 'identity'> & { identity?: EcfIdentity };
 export type EcfPreview = {
-  identity: EcfIdentity;
+  identity: Pick<EcfIdentity, 'ecfCode' | 'name'>;
   rating: Pick<EcfRatingSummary, 'domain' | 'currentRating' | 'effectiveDate'>;
 };

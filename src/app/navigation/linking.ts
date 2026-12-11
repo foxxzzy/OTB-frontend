@@ -19,6 +19,10 @@ export const linking: LinkingOptions<RootStackParamList> = {
       CreateAccount: 'create-account',
       ForgotPassword: 'forgot-password',
       ResetPassword: RESET_PASSWORD_PATH,
+      BehaviourRules: 'welcome/rules',
+      BehaviourRulesInfo: 'behaviour-rules',
+      OperatorReports: 'settings/safety-review',
+      BlockedAccounts: 'settings/blocked-accounts',
       ProfileSetup: 'welcome/profile',
       MainTabs: {
         screens: {

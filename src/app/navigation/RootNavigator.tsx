@@ -1,3 +1,6 @@
+import {BehaviourRulesScreen,BehaviourRulesInfoScreen} from '@/screens/onboarding/BehaviourRulesScreen';
+import {OperatorReportsScreen} from '@/screens/settings/safety/OperatorReportsScreen';
+import {BlockedAccountsScreen} from '@/screens/settings/safety/BlockedAccountsScreen';
 import {ClubReportsScreen} from '@/screens/club/ClubReportsScreen';
 import {needsProfileCompletion} from '@/features/profile/onboarding';
 import {NotificationsScreen} from '@/screens/notifications/NotificationsScreen';
@@ -90,17 +93,19 @@ export function RootNavigator() {
   // Private screens still wait for the same session/profile checks. Public,
   // bundled legal information does not need a successful network request.
   const flow = rootFlow({authStatus:state.status,recoveringPassword:isRecoveringPassword,
-    profileStatus:profileState.status,profileComplete:profileState.status==='ready'&&!needsProfileCompletion(profileState.profile)});
+    profileStatus:profileState.status,safetyReady:profileState.status==='ready'&&profileState.profile.safety?.rulesAccepted===true&&profileState.profile.safety?.suspended===false,profileComplete:profileState.status==='ready'&&!needsProfileCompletion(profileState.profile)});
 
   return (
     <Stack.Navigator key={state.status==='signedIn'?state.user.id:'signedOut'} screenLayout={requestScreenLayout} screenOptions={{ headerShown: false }}>
       {flow === 'startup' && <Stack.Screen name="Startup" component={StartupScreen}/>}
       {flow === 'signedOut' && renderSignedOutScreens()}
       {flow === 'passwordRecovery' && <Stack.Screen name="ResetPassword" component={ResetPasswordScreen} />}
+      {flow === 'safety' && <Stack.Group><Stack.Screen name="BehaviourRules" component={BehaviourRulesScreen}/><Stack.Screen name="Help" component={HelpScreen}/><Stack.Screen name="AccountSettings" component={AccountSettingsScreen}/><Stack.Screen name="ExportData" component={ExportDataScreen}/></Stack.Group>}
       {flow === 'profileSetup' && <Stack.Group><Stack.Screen name="ProfileSetup" component={ProfileSetupScreen} /><Stack.Screen name="Help" component={HelpScreen}/><Stack.Screen name="PrivacySettings" component={PrivacySettingsScreen}/><Stack.Screen name="AccountSettings" component={AccountSettingsScreen}/></Stack.Group>}
       {flow === 'app' && renderSignedInScreens(mode)}
       {/* Notices are local and available without an account or completed profile. */}
       <Stack.Group>
+        <Stack.Screen name="BehaviourRulesInfo" component={BehaviourRulesInfoScreen}/>
         <Stack.Screen name="LegalDocument" component={LegalDocumentScreen} />
         <Stack.Screen name="OpenSourceLicences" component={OpenSourceLicencesScreen} />
         <Stack.Screen name="LicenceLibraries" component={LicenceLibrariesScreen} />
@@ -182,6 +187,8 @@ function renderSignedInScreens(mode: AppMode) {
 
       <Stack.Group>
         <Stack.Screen name="Settings" component={SettingsScreen} />
+        <Stack.Screen name="OperatorReports" component={OperatorReportsScreen}/>
+        <Stack.Screen name="BlockedAccounts" component={BlockedAccountsScreen}/>
         <Stack.Screen name="AccountSettings" component={AccountSettingsScreen} />
         <Stack.Screen name="ChessIdentitySettings" component={ChessIdentitySettingsScreen} />
         <Stack.Screen name="AppearanceSettings" component={AppearanceSettingsScreen} />

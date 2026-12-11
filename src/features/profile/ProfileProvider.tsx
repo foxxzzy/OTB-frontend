@@ -46,7 +46,7 @@ export function ProfileProvider({ children }: { children: ReactNode }) {
   const activeUserId = useRef(userId);
   activeUserId.current = userId;
   const profile = state.status === 'ready' && state.profile.id === userId ? state.profile : null;
-  const scope = profile ? `${profile.id}:${profile.playerId ?? ''}` : null;
+  const scope = profile && profile.safety?.rulesAccepted!==false && profile.safety?.suspended!==true ? `${profile.id}:${profile.playerId ?? ''}` : null;
   const activeScope = useRef(scope);
   activeScope.current = scope;
   const [scopedEcf, setScopedEcf] = useState<{ scope: string; state: EcfState } | null>(null);

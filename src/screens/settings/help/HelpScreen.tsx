@@ -26,6 +26,7 @@ export function HelpScreen() {
       </SettingsGroup>
 
       <SettingsGroup title="Legal information">
+        <NavigationRow label="Behaviour rules" onPress={() => navigation.navigate('BehaviourRulesInfo')}/>
         <NavigationRow label="Privacy Policy" onPress={() => navigation.navigate('LegalDocument', {documentId: 'privacy'})}/>
         <NavigationRow label="Terms of Use" onPress={() => navigation.navigate('LegalDocument', {documentId: 'terms'})}/>
         <NavigationRow label="Junior Privacy Guide" onPress={() => navigation.navigate('LegalDocument', {documentId: 'children'})}/>
